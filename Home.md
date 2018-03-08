@@ -19,14 +19,14 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
-**a. What line(s) of code do you need to change to make the LED blink (like, at all)?**
+#### a. What line(s) of code do you need to change to make the LED blink (like, at all)?
 First, we need to add int ledPin = 9; to let the program know that LED is connected to digital pin 9.
 Then we would need to change LED_BUILTIN to ledPin so it uses ledPin as an output
 
-**b. What line(s) of code do you need to change to change the rate of blinking?**
+#### b. What line(s) of code do you need to change to change the rate of blinking?
 We need to change time inside delay(time); to change the rate of blinking.
 
-**c. What circuit element would you want to add to protect the board and external LED?**
+#### c. What circuit element would you want to add to protect the board and external LED?
 Resistor
 
 ## 2. Digitally toggle LEDs on and off using the Arduino
@@ -58,11 +58,11 @@ void loop() {
   }
 }
 ```
-**a. Which lines do you need to modify to correspond with your button and LED pins?**
+#### a. Which lines do you need to modify to correspond with your button and LED pins?
 The number of the pushbutton pin: const int buttonPin = 2;     
-The number of the LED pin: const int ledPin =  9; 
+The number of the LED pin: ``` const int ledPin =  9; ```
      
-**b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.**
+#### b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.
 See above.
 
  
@@ -92,3 +92,5 @@ void loop() {
   }
 }
 ```
+#### a) Which line(s) of code do you need to modify to correspond with your LED pin?
+```int ledPin = 9;    ```
