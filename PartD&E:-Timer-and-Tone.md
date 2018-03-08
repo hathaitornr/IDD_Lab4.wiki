@@ -1,5 +1,9 @@
 ### A loop countdown timer that will flash LEDs and play a short melody when the time is up.
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Timer.jpg" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1Q-voLBNBIS8v7SeBhH920-uiAbzg7_Q-/view?usp=sharing)
+
 #### Code
 
 ```
