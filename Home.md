@@ -59,7 +59,7 @@ void loop() {
 }
 ```
 #### a. Which lines do you need to modify to correspond with your button and LED pins?
-The number of the pushbutton pin: const int buttonPin = 2;     
+The number of the pushbutton pin: ```const int buttonPin = 2; ```  
 The number of the LED pin: ``` const int ledPin =  9; ```
      
 #### b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.
