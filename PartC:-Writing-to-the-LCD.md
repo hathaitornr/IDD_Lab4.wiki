@@ -1,4 +1,7 @@
+### Display Hello World on LCD
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Hello_World.JPG" width="300" height="225"> 
 
+**Code** 
 ```
 // include the library code:
 #include <LiquidCrystal.h>
@@ -34,10 +37,20 @@ void loop() {
 I mistakenly connected everything backward. I had to redo all the circuits again.
 
 #### c. What line of code do you need to change to make it flash your name instead of "Hello World"?
-```lcd.print("Mew!");```
+Change ```lcd.print("hello, world!");``` to ```lcd.print("Mew!");```
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Hello_Name.JPG" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1Gamuzwr5OrnyCHrBA2WICjz_MpKi4wM1/view?usp=sharing) 
+
+### Lowly Multimeter
 #### d. Include a copy of your Lowly Multimeter code in your lab write-up.
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Lowly_Multimeter.jpg" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1lwU8GTow860JEkHciKc3KdQBY8d6-i3e/view?usp=sharing) 
+
+**Code**
 ```
 // include the library code:
 #include <LiquidCrystal.h>
@@ -71,8 +84,14 @@ void loop() {
 }
 ```
 
+### FSR Thumb Wrestling
 #### e. Include a copy of your FSR thumb wrestling code in your lab write-up.
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Thumb_Wrestling.jpg" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1P3d4V-y7AAFqzmqx0BmOc0M2Ka9-cvf2/view?usp=sharing) 
+
+**Code**
 ```
 // include the library code:
 #include <LiquidCrystal.h>
