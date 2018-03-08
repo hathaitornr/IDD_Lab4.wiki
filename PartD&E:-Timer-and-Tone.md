@@ -98,7 +98,7 @@ void loop() {
 ```
 
 #### a. How would you change the code to make the song play twice as fast?
-
+In order to have the song play twice as fast you need to change the variable ```pauseBetweenNotes``` via ```pauseBetweenNotes = pauseBetweenNotes / 2```
 boo
 
 #### b. What song is playing?
