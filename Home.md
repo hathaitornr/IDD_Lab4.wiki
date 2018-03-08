@@ -103,10 +103,10 @@ void loop() {
     delay(10);
   }
 ```
-Delay time, delay(milliseconds), will change the rate of fading. Also, fadeValue += [Num] and fadeValue -= [Num] will change the incrementation of the value.
+Delay time, delay(milliseconds), will change the rate of fading. Also, ```fadeValue += [Num]``` and ```fadeValue -= [Num]``` will change the incrementation of the value.
 
 #### c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?
-Change the fadeValue += 1 to a non-linear function
+Change the ```fadeValue += 1``` to a non-linear function
 
 # Part B. Advanced Inputs
 ## 1. Potentiometer
@@ -228,7 +228,7 @@ void loop() {
 I mistakenly connected everything backward. I had to redo all the circuits again.
 
 #### c. What line of code do you need to change to make it flash your name instead of "Hello World"?
-lcd.print("Mew!");
+```lcd.print("Mew!");```
 
 #### d. Include a copy of your Lowly Multimeter code in your lab write-up.
 
