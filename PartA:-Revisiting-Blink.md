@@ -1,5 +1,3 @@
-# Part A: Revisiting Blink
-
 ## 1. Blinking LEDs with Arduino
 
 
