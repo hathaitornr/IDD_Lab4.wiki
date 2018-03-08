@@ -135,7 +135,9 @@ void loop() {
 ```
 int sensorPin = A0;    // select the input pin for the potentiometer
 int ledPin = 9;      // select the pin for the LED
-int sensorValue = 0;  // variable to store the value coming from the sensor
+int sensorValue = analogRead(sensorPin);  // variable to store the value coming from the sensor
+int vIn = 5; // input voltage
+int resistance = 22000;
 
 void setup() {
   // declare the ledPin as an OUTPUT:
@@ -145,13 +147,16 @@ void setup() {
 }
 
 void loop() {
-  // read the value from the sensor:
-  sensorValue = analogRead(sensorPin);
+  float vOut = sensorValue * (vIn / 1023.0); // output voltage
+  float resistorValue = ((vIn / vOut) * resistance) - resistance; // resistance values from the force sensor
+
   // turn the ledPin on
-  analogWrite(ledPin, sensorValue / 4);
+  analogWrite(ledPin, sensorValue / 4);  
+
   if(sensorValue != 0) {
-    Serial.println(sensorValue);
+    Serial.println(resistorValue);
   }
+}
 ```
 
 #### a. What resistance values do you see from your force sensor? 
