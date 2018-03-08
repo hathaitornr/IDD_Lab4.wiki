@@ -1,6 +1,8 @@
 ## 1. Blinking LEDs with Arduino
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Blinking_LED2.jpg" width="300" height="225"><img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Blinking_LED.jpg" width="300" height="225">
 
+**Code**
 ```int ledPin = 9;    // LED connected to digital pin 9
 // the setup function runs once when you press reset or power the board
 
@@ -17,9 +19,10 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
+
 #### a. What line(s) of code do you need to change to make the LED blink (like, at all)?
 First, we need to add ```int ledPin = 9; ``` to let the program know that LED is connected to digital pin 9.
-Then we would need to change LED_BUILTIN to ledPin so it uses ledPin as an output
+Then we would need to change ```LED_BUILTIN``` to ```ledPin``` so it uses ```ledPin``` as an output
 
 #### b. What line(s) of code do you need to change to change the rate of blinking?
 We need to change time inside ``` delay(time);``` to change the rate of blinking.
@@ -28,6 +31,12 @@ We need to change time inside ``` delay(time);``` to change the rate of blinking
 Resistor
 
 ## 2. Digitally toggle LEDs on and off using the Arduino
+
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Toggle_LED.jpg" width="300" height="225">
+
+Click for [VIDEO](https://drive.google.com/file/d/1pkqXyc76iWXLGg6Cp2WvoNasjYs48WfI/view?usp=sharing)
+
+**Code**
 ```// constants won't change. They're used here to set pin numbers:
 const int buttonPin = 2;     // the number of the pushbutton pin
 const int ledPin =  9;      // the number of the LED pin
@@ -64,6 +73,12 @@ The number of the LED pin: ``` const int ledPin =  9; ```
 See above.
 
 ## 3. Fading LEDs on and off using Arduino
+
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Fading_LED.jpg" width="300" height="225">
+
+Click for [VIDEO](https://drive.google.com/file/d/1Q4IFuYSnMvRgbhn4IcO6-IXZPnPb1Qqp/view?usp=sharing)
+
+**Code**
 ```
 int ledPin = 9;    // LED connected to digital pin 9
 
