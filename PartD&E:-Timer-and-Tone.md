@@ -98,8 +98,18 @@ void loop() {
 ```
 
 #### a. How would you change the code to make the song play twice as fast?
-In order to have the song play twice as fast you need to change the variable ```pauseBetweenNotes``` via ```pauseBetweenNotes = pauseBetweenNotes / 2```
-boo
-
+We would have to change
+```
+int noteDurations[] = {
+  4, 8, 8, 4, 4, 4, 4, 4
+};
+```
+to
+```
+int noteDurations[] = {
+  8, 16, 16, 8, 8, 8, 8, 8
+};
+```
 #### b. What song is playing?
-@_@
+John Williams's Star Wars Theme Song 👾 😄 👽 
+[YouTube](https://youtu.be/EjMNNpIksaI)
