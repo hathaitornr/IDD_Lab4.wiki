@@ -1,6 +1,10 @@
 ## 1. Potentiometer
 
-#### a. Post a copy of your new code in your lab write-up.
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Potentiometer.jpg" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1GUJDwACIYC_M_Aci50mH1wJ2YNWj34WK/view?usp=sharing)
+
+**Code** 
 ```
 int sensorPin = A0;    // select the input pin for the potentiometer
 int ledPin = 9;      // select the pin for the LED
@@ -21,6 +25,11 @@ void loop() {
 
 ## 2. Force Sensitive Sensor
 
+<img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Force_Sensitive_Sensor.jpg" width="300" height="225"> 
+
+Click for [VIDEO](https://drive.google.com/file/d/1buVcjIxKVds6TN8jefbg1Bv79Q8JmXw6/view?usp=sharing) 
+
+**Code** 
 ```
 int sensorPin = A0;    // select the input pin for the potentiometer
 int ledPin = 9;      // select the pin for the LED
@@ -84,4 +93,3 @@ void loop() {
   }
 }
 ```
-
