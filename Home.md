@@ -6,6 +6,7 @@
 `int ledPin = 9;    // LED connected to digital pin 9`
 
 `// the setup function runs once when you press reset or power the board`
+
 `void setup() {`
   `// initialize digital pin ledPin as an output.`
   `pinMode(ledPin, OUTPUT);`
@@ -28,3 +29,43 @@ We need to change time inside delay(time); to change the rate of blinking.
 
 **c. What circuit element would you want to add to protect the board and external LED?**
 Resistor
+
+**## 2. Digitally toggle LEDs on and off using the Arduino**
+`// constants won't change. They're used here to set pin numbers:'
+`const int buttonPin = 2;     // the number of the pushbutton pin`
+`const int ledPin =  9;      // the number of the LED pin`
+
+`// variables will change:`
+`int buttonState = 0;         // variable for reading the pushbutton status`
+
+`void setup() {`
+  `// initialize the LED pin as an output:`
+  `pinMode(ledPin, OUTPUT);`
+  `// initialize the pushbutton pin as an input:`
+  `pinMode(buttonPin, INPUT);`
+`}`
+
+`void loop() {`
+  `// read the state of the pushbutton value:`
+  `buttonState = digitalRead(buttonPin);`
+
+  `// check if the pushbutton is pressed. If it is, the buttonState is HIGH:`
+  `if (buttonState == HIGH) {`
+    `// turn LED on:`
+    `digitalWrite(ledPin, HIGH);`
+  `} else {`
+    `// turn LED off:`
+    `digitalWrite(ledPin, LOW);`
+  `}`
+`}`
+
+**a. Which lines do you need to modify to correspond with your button and LED pins?**
+The number of the pushbutton pin: const int buttonPin = 2;     
+The number of the LED pin: const int ledPin =  9; 
+     
+**b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.**
+See above.
+
+ 
+3. Fading LEDs on and off using Arduino
+
