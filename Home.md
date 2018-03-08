@@ -1,6 +1,6 @@
-# **Part A: Revisiting Blink**
+# Part A: Revisiting Blink
 
-**## 1. Blinking LEDs with Arduino**
+## 1. Blinking LEDs with Arduino
 
 
 ```int ledPin = 9;    // LED connected to digital pin 9
@@ -29,7 +29,7 @@ We need to change time inside delay(time); to change the rate of blinking.
 **c. What circuit element would you want to add to protect the board and external LED?**
 Resistor
 
-**## 2. Digitally toggle LEDs on and off using the Arduino**
+## 2. Digitally toggle LEDs on and off using the Arduino
 ```// constants won't change. They're used here to set pin numbers:
 const int buttonPin = 2;     // the number of the pushbutton pin
 const int ledPin =  9;      // the number of the LED pin
@@ -66,5 +66,29 @@ The number of the LED pin: const int ledPin =  9;
 See above.
 
  
-3. Fading LEDs on and off using Arduino
+## 3. Fading LEDs on and off using Arduino
+```
+int ledPin = 9;    // LED connected to digital pin 9
 
+void setup() {
+  // nothing happens in setup
+}
+
+void loop() {
+  // fade in from min to max in increments of 1 points:
+  for (int fadeValue = 0 ; fadeValue <= 255; fadeValue += 1) {
+    // sets the value (range from 0 to 255):
+    analogWrite(ledPin, fadeValue);
+    // wait for 10 milliseconds to see the dimming effect
+    delay(10);
+  }
+
+  // fade out from max to min in increments of 1 points:
+  for (int fadeValue = 255 ; fadeValue >= 0; fadeValue -= 1) {
+    // sets the value (range from 0 to 255):
+    analogWrite(ledPin, fadeValue);
+    // wait for 10 milliseconds to see the dimming effect
+    delay(10);
+  }
+}
+```
