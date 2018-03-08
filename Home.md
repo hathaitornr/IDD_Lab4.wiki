@@ -65,7 +65,6 @@ The number of the LED pin: ``` const int ledPin =  9; ```
 #### b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.
 See above.
 
- 
 ## 3. Fading LEDs on and off using Arduino
 ```
 int ledPin = 9;    // LED connected to digital pin 9
