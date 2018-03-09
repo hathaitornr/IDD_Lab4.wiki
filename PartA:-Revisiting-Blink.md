@@ -118,4 +118,4 @@ void loop() {
 Delay time, delay(milliseconds), will change the rate of fading. Also, ```fadeValue += [Num]``` and ```fadeValue -= [Num]``` will change the incrementation of the value.
 
 #### c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?
-Change the ```fadeValue += 1``` to a non-linear function
+Change the ```fadeValue += 1``` to a non-linear function (exponential)
