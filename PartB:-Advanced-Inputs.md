@@ -64,6 +64,7 @@ When the Vin = 5V and you apply a large amount of force to get the highest senso
 logarithmic
 
 #### c. Can you change the LED fading code values so that you get the full range of output voltages from using your FSR?
+The values given by the FSR range from 0 to 1023 (not pressing gives a value of 0 and pressing it as hard as possible gives a rough value of 1023). Then, these values must be mapped to the LED values, which range from 0 to 255. This can be done by dividing the sensor value by 4, i.e. ```sensorValue / 4```.
 
 ```
 int sensorPin = A0;    // select the input pin for the potentiometer
