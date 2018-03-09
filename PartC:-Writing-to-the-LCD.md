@@ -37,7 +37,7 @@ void loop() {
 I mistakenly connected everything backward. I had to redo all the circuits again.
 
 #### c. What line of code do you need to change to make it flash your name instead of "Hello World"?
-Change ```lcd.print("hello, world!");``` to ```lcd.print("Mew!");```
+Change ```lcd.print("hello, world!");``` to ```lcd.print("Mew!");``` or ```lcd.print("Daren!");```
 
 <img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Hello_Name.JPG" width="300" height="225"> 
 
