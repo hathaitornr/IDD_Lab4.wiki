@@ -1,10 +1,10 @@
-## Christmas Timer
+## Christmas Timer 🎄 🎁 
 ### A loop countdown timer that will flash LEDs and play a short Christmas melody when the time is up.
 
 <img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Timer.jpg" width="300" height="225"> 
 
 Click for [VIDEO](https://drive.google.com/file/d/1ot2_CQJq7YsGDe8c_kefHeiudbyzMqj7/view?usp=sharing)
-
+🎅 ☃️ 
 #### Code
 
 ```
