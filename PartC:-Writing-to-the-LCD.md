@@ -121,6 +121,7 @@ void loop() {
   lcd.print("Player2: ");
   lcd.setCursor(9, 1);
   lcd.print(analogRead(A1));
+}
 ```
 
 
