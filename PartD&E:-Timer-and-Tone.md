@@ -1,23 +1,28 @@
-### A loop countdown timer that will flash LEDs and play a short melody when the time is up.
+## Christmas Timer
+### A loop countdown timer that will flash LEDs and play a short Christmas melody when the time is up.
 
 <img src="https://github.com/hathaitornr/IDD_Lab4/blob/master/pics/Timer.jpg" width="300" height="225"> 
 
-Click for [VIDEO](https://drive.google.com/file/d/1Q-voLBNBIS8v7SeBhH920-uiAbzg7_Q-/view?usp=sharing)
+Click for [VIDEO](https://drive.google.com/file/d/1ot2_CQJq7YsGDe8c_kefHeiudbyzMqj7/view?usp=sharing)
 
 #### Code
 
 ```
+
 // include the library code:
 #include <LiquidCrystal.h>
 #include "pitches.h"
 
 // notes in the melody:
 int melody[] = {
-  NOTE_C4, NOTE_G3, NOTE_G3, NOTE_A3, NOTE_G3, 0, NOTE_B3, NOTE_C4
+  NOTE_D3, NOTE_B3, NOTE_A3, NOTE_G3, NOTE_D3,
+  NOTE_D3, NOTE_D3, NOTE_D3, NOTE_B3, NOTE_A3, NOTE_G3, NOTE_E3, 0,
+  NOTE_E3, NOTE_C4, NOTE_B3, NOTE_A3, NOTE_FS3, 0,
+  NOTE_D4, NOTE_D4, NOTE_C4, NOTE_A3, NOTE_B3
 };
 // note durations: 4 = quarter note, 8 = eighth note, etc.:
 int noteDurations[] = {
-  4, 8, 8, 4, 4, 4, 4, 4
+  4, 4, 4, 4, 2.5, 8, 8, 4, 4, 4, 4, 2.5, 2, 4, 4, 4, 4, 2.5, 2, 4, 4, 4, 4, 1
 };
 
 // initialize the library by associating any needed LCD interface pin
@@ -64,7 +69,7 @@ void loop() {
      }
       // flashing LEDS when timer ends
       if (i == 0){
-        for (int i=0; i<8; i++){
+        for (int i=0; i<24; i++){
           digitalWrite(ledPin1, HIGH);
           delay(10);
           digitalWrite(ledPin1, LOW);
@@ -78,6 +83,7 @@ void loop() {
           delay(10);
           digitalWrite(ledPin4, LOW);
           Serial.print("Timer " + String(i));
+          
           // to calculate the note duration, take one second divided by the note type.
           //e.g. quarter note = 1000 / 4, eighth note = 1000/8, etc.
           int noteDuration = 1000 / noteDurations[i];
@@ -95,6 +101,7 @@ void loop() {
       }  
    }
 }
+
 ```
 
 #### a. How would you change the code to make the song play twice as fast?
